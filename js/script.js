@@ -50,8 +50,30 @@
 
   /* ============ SLAB GALLERY ============ */
   const slabGrid = $('#slab-grid');
+  const slabMoreWrap = $('#slab-more');
+  const slabMoreBtn  = $('#slab-more-btn');
+  const SLAB_INITIAL = 8; // 2 rows on desktop (4-wide grid)
+  let slabExpanded = false;
+  let slabCurrentList = [];
+
+  const applySlabVisibility = () => {
+    const cards = slabGrid.querySelectorAll('.slab');
+    cards.forEach((card, i) => {
+      card.style.display = (slabExpanded || i < SLAB_INITIAL) ? '' : 'none';
+    });
+    if (slabMoreWrap && slabMoreBtn) {
+      const overflow = slabCurrentList.length > SLAB_INITIAL;
+      slabMoreWrap.style.display = overflow ? '' : 'none';
+      slabMoreBtn.textContent = slabExpanded
+        ? 'Show fewer slabs'
+        : `View more slabs (${slabCurrentList.length - SLAB_INITIAL})`;
+    }
+  };
+
   const renderSlabs = (filter = 'All') => {
     const list = filter === 'All' ? slabs : slabs.filter(s => s.material === filter);
+    slabCurrentList = list;
+    slabExpanded = false;
     slabGrid.innerHTML = list.map(s => `
       <article class="slab" data-material="${s.material}" data-slab-id="${s.id}">
         <div class="slab__img">
@@ -70,6 +92,7 @@
         </div>
       </article>
     `).join('');
+    applySlabVisibility();
     observeReveals();
   };
   renderSlabs();
@@ -81,6 +104,13 @@
       renderSlabs(btn.dataset.filter);
     });
   });
+
+  if (slabMoreBtn) {
+    slabMoreBtn.addEventListener('click', () => {
+      slabExpanded = !slabExpanded;
+      applySlabVisibility();
+    });
+  }
 
   // delegate click — open lightbox
   slabGrid.addEventListener('click', (e) => {
@@ -544,6 +574,19 @@
 
   /* ============ KICK OFF OBSERVERS ============ */
   observeReveals();
+
+  /* ============ REGION CARD FLIP ============ */
+  $$('.region-card__flip').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const card = btn.closest('.region-card');
+      if (!card) return;
+      const flipped = card.classList.toggle('is-flipped');
+      card.querySelectorAll('.region-card__flip').forEach(b => {
+        b.setAttribute('aria-expanded', String(flipped));
+      });
+    });
+  });
 
   /* ============ SAFETY NET: force-reveal anything still hidden after 1.5s ============ */
   // Guards against IntersectionObserver not firing for content rendered post-init

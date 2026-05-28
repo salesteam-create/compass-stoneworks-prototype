@@ -42,7 +42,7 @@
 <!-- ============ HERO ============ -->
 <section class="hero" id="top">
   <div class="hero__media">
-    <img src="images/stone-texture.jpg" alt="Black marble texture" />
+    <video src="hero%20video.mp4" autoplay muted loop playsinline preload="auto"></video>
     <div class="hero__veil"></div>
   </div>
   <div class="hero__content container">
@@ -160,6 +160,9 @@
     <div class="slab-grid" id="slab-grid">
       <!-- injected by js -->
     </div>
+    <div class="slab-more" id="slab-more">
+      <button type="button" class="btn btn--outline" id="slab-more-btn">View more slabs</button>
+    </div>
   </div>
 </section>
 
@@ -172,37 +175,67 @@
       <p class="section__sub">Two-state operation, professional install crews, software-managed inventory. The infrastructure behind every job — single-family or 200-unit.</p>
     </div>
 
-    <div class="caps-grid">
-      <article class="cap reveal">
-        <span class="cap__num">01</span>
-        <h3>In-house digital templating</h3>
-        <p>Laser-measured templates to ±1/16″. No chalk-line guesswork, no remeasure trips, no install-day surprises.</p>
-      </article>
-      <article class="cap reveal">
-        <span class="cap__num">02</span>
-        <h3>CNC fabrication <span class="cap__flag">[TBD: confirm equipment list]</span></h3>
-        <p>Automated edge profiling, repeatable across multi-unit projects. Eased, mitered, ogee, waterfall — spec it once, run it across every unit.</p>
-      </article>
-      <article class="cap reveal">
-        <span class="cap__num">03</span>
-        <h3>Software-managed inventory</h3>
-        <p>Slabsmith / SlabCloud integration. Live slab availability across both yards. Specifiers see exactly what's on hand before committing the order.</p>
-      </article>
-      <article class="cap reveal">
-        <span class="cap__num">04</span>
-        <h3>Two-state operation</h3>
-        <p>Bantam, CT shop and Urbana, OH shop running in parallel. Combined yard inventory available to either market.</p>
-      </article>
-      <article class="cap reveal">
-        <span class="cap__num">05</span>
-        <h3>Bonded &amp; insured install crews</h3>
-        <p>OSHA-compliant install protocols. COI on file with every major Columbus and Dayton GC we work with. No site-access friction.</p>
-      </article>
-      <article class="cap reveal">
-        <span class="cap__num">06</span>
-        <h3>Project management for commercial volume</h3>
-        <p>Moraware Systemize backend. Install-date confirmation within 48 hours of template. Builder portals available on request.</p>
-      </article>
+    <div class="caps-list">
+      <details class="cap-item reveal">
+        <summary>
+          <span class="cap__num">01</span>
+          <span class="cap__title">In-house digital templating</span>
+          <span class="cap__icon" aria-hidden="true">+</span>
+        </summary>
+        <div class="cap__body">
+          <p>Laser-measured templates to ±1/16″. No chalk-line guesswork, no remeasure trips, no install-day surprises.</p>
+        </div>
+      </details>
+      <details class="cap-item reveal">
+        <summary>
+          <span class="cap__num">02</span>
+          <span class="cap__title">CNC fabrication <span class="cap__flag">[TBD: confirm equipment list]</span></span>
+          <span class="cap__icon" aria-hidden="true">+</span>
+        </summary>
+        <div class="cap__body">
+          <p>Automated edge profiling, repeatable across multi-unit projects. Eased, mitered, ogee, waterfall — spec it once, run it across every unit.</p>
+        </div>
+      </details>
+      <details class="cap-item reveal">
+        <summary>
+          <span class="cap__num">03</span>
+          <span class="cap__title">Software-managed inventory</span>
+          <span class="cap__icon" aria-hidden="true">+</span>
+        </summary>
+        <div class="cap__body">
+          <p>Slabsmith / SlabCloud integration. Live slab availability across both yards. Specifiers see exactly what's on hand before committing the order.</p>
+        </div>
+      </details>
+      <details class="cap-item reveal">
+        <summary>
+          <span class="cap__num">04</span>
+          <span class="cap__title">Two-state operation</span>
+          <span class="cap__icon" aria-hidden="true">+</span>
+        </summary>
+        <div class="cap__body">
+          <p>Bantam, CT shop and Urbana, OH shop running in parallel. Combined yard inventory available to either market.</p>
+        </div>
+      </details>
+      <details class="cap-item reveal">
+        <summary>
+          <span class="cap__num">05</span>
+          <span class="cap__title">Bonded &amp; insured install crews</span>
+          <span class="cap__icon" aria-hidden="true">+</span>
+        </summary>
+        <div class="cap__body">
+          <p>OSHA-compliant install protocols. COI on file with every major Columbus and Dayton GC we work with. No site-access friction.</p>
+        </div>
+      </details>
+      <details class="cap-item reveal">
+        <summary>
+          <span class="cap__num">06</span>
+          <span class="cap__title">Project management for commercial volume</span>
+          <span class="cap__icon" aria-hidden="true">+</span>
+        </summary>
+        <div class="cap__body">
+          <p>Moraware Systemize backend. Install-date confirmation within 48 hours of template. Builder portals available on request.</p>
+        </div>
+      </details>
     </div>
   </div>
 </section>
@@ -231,102 +264,185 @@
 <!-- ============ SERVICE AREAS ============ -->
 <section class="section section--cream" id="service-areas">
   <div class="container">
-    <div class="region">
-      <!-- Left: copy + featured list + stat row -->
-      <div class="region__copy reveal">
-        <p class="eyebrow">Where We Work</p>
-        <h2>Established across<br/>Central Ohio.</h2>
-        <p class="region__intro">Our crew templates, fabricates and installs within a 60-mile radius of our Urbana workshop — Ohio's quietest stretch of high-end residential and trade work. Hover or click any market to see recent installs, lead times and active jobs.</p>
+    <div class="section__head reveal">
+      <p class="eyebrow">Where We Work</p>
+      <h2>Established across Central Ohio.</h2>
+      <p class="section__sub">Templated, fabricated and installed within a 60-mile radius of our Urbana workshop. Four primary markets — each with its own crew, its own lead time, its own roster of completed work.</p>
+    </div>
 
-        <ul class="featured-list" id="featured-list">
-          <!-- injected by js -->
-        </ul>
-
-        <div class="region-stats">
-          <div><strong>16</strong><span>cities served</span></div>
-          <div><strong>200+</strong><span>installs to date</span></div>
-          <div><strong>1–2 wk</strong><span>avg lead time</span></div>
-          <div><strong>60 mi</strong><span>service radius</span></div>
-        </div>
-      </div>
-
-      <!-- Right: dark-luxury map -->
-      <div class="region__map reveal">
-        <!-- filter chips -->
-        <div class="map-filters" id="map-filters">
-          <button type="button" class="map-filter is-active" data-cat="All">All Markets</button>
-          <button type="button" class="map-filter" data-cat="Kitchen">Kitchens</button>
-          <button type="button" class="map-filter" data-cat="Bath">Baths</button>
-          <button type="button" class="map-filter" data-cat="Commercial">Commercial</button>
-        </div>
-
-        <div class="region-map-wrap" id="region-map-wrap">
-          <svg class="region-map" viewBox="0 0 600 480" xmlns="http://www.w3.org/2000/svg" aria-label="Ohio service-area map" preserveAspectRatio="xMidYMid meet">
-            <defs>
-              <radialGradient id="radiusGlow" cx="50%" cy="50%" r="50%">
-                <stop offset="0%"   stop-color="#c8893a" stop-opacity="0.18"/>
-                <stop offset="60%"  stop-color="#c8893a" stop-opacity="0.06"/>
-                <stop offset="100%" stop-color="#c8893a" stop-opacity="0"/>
-              </radialGradient>
-              <filter id="pinShadow" x="-50%" y="-50%" width="200%" height="200%">
-                <feGaussianBlur in="SourceAlpha" stdDeviation="1.4"/>
-                <feOffset dx="0" dy="1.5" result="off"/>
-                <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
-                <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
-              </filter>
-            </defs>
-
-            <!-- Simplified Ohio outline -->
-            <path class="region-map__outline" d="M 30 40 L 230 40 L 240 60 L 380 80 L 555 65 L 600 30 L 600 180 L 565 235 L 480 340 L 365 420 L 200 440 L 60 410 L 25 360 L 22 60 Z" />
-
-            <!-- topology accent lines -->
-            <g class="region-map__topo">
-              <path d="M 40 130 Q 200 110, 380 145 T 595 165" />
-              <path d="M 50 210 Q 220 195, 430 220 T 590 240" />
-              <path d="M 60 290 Q 230 270, 420 295 T 555 305" />
-              <path d="M 80 360 Q 230 345, 380 360 T 510 360" />
-            </g>
-
-            <!-- 60-mile service radius around Urbana (glow + ring) -->
-            <g id="region-map-radius"></g>
-
-            <!-- City pins, drawn dynamically -->
-            <g id="region-map-pins"></g>
-          </svg>
-
-          <!-- Hover tooltip -->
-          <div class="region-map__tooltip" id="region-map-tooltip" aria-hidden="true"></div>
-
-          <!-- Click popup card -->
-          <div class="map-popup" id="map-popup" aria-hidden="true">
-            <button class="map-popup__close" id="map-popup-close" aria-label="Close">×</button>
-            <div class="map-popup__head">
-              <h3 id="map-popup-city"></h3>
-              <span class="map-popup__distance" id="map-popup-distance"></span>
+    <div class="region-grid">
+      <article class="region-card region-card--anchor reveal" data-city="Urbana">
+        <div class="region-card__inner">
+          <div class="region-card__face region-card__face--front">
+            <div class="region-card__media">
+              <img src="https://images.pexels.com/photos/1616163/pexels-photo-1616163.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Rural Ohio landscape near Urbana" loading="lazy" />
+              <span class="region-card__badge region-card__badge--hq">HQ · Showroom</span>
             </div>
-            <div class="map-popup__row">
-              <span class="map-popup__label">Typical lead time</span>
-              <span class="map-popup__val" id="map-popup-lead"></span>
+            <div class="region-card__body">
+              <header class="region-card__head">
+                <h3>Urbana</h3>
+                <span class="region-card__distance">Home base</span>
+              </header>
+              <div class="region-card__stats">
+                <div><strong>Same week</strong><span>Lead time</span></div>
+                <div><strong>80+</strong><span>Installs</span></div>
+                <div><strong>0 mi</strong><span>From shop</span></div>
+              </div>
+              <button type="button" class="region-card__flip" aria-expanded="false">
+                <span>Local detail</span><span class="region-card__flip-icon" aria-hidden="true">+</span>
+              </button>
             </div>
-            <div class="map-popup__row map-popup__row--col">
-              <span class="map-popup__label">Services</span>
-              <div class="map-popup__svc" id="map-popup-svc"></div>
-            </div>
-            <div class="map-popup__projects" id="map-popup-projects">
-              <!-- injected by js -->
-            </div>
-            <a href="#projects" class="map-popup__cta" id="map-popup-cta">View Local Projects →</a>
           </div>
-
-          <!-- Legend -->
-          <div class="region-map__legend">
-            <span><i class="legend-dot legend-dot--hq"></i> HQ · Showroom</span>
-            <span><i class="legend-dot legend-dot--featured"></i> Primary market</span>
-            <span><i class="legend-dot legend-dot--other"></i> Service area</span>
-            <span><i class="legend-dot legend-dot--active"></i> Active install</span>
+          <div class="region-card__face region-card__face--back">
+            <div class="region-card__back-body">
+              <header class="region-card__head">
+                <h3>Urbana</h3>
+                <span class="region-card__distance">Home base</span>
+              </header>
+              <p>Our 12,000 sq ft fabrication shop and slab yard. Walk-in showroom open by appointment — bring your plans, leave with templated samples.</p>
+              <ul>
+                <li><span>Services</span> Residential · Builder · Commercial</li>
+                <li><span>Active jobs</span> 6 in template / fab</li>
+                <li><span>Recent</span> Champaign Co. estate kitchen, Monument Square remodel</li>
+              </ul>
+              <button type="button" class="region-card__flip" aria-expanded="true">
+                <span class="region-card__flip-icon" aria-hidden="true">×</span>
+              </button>
+            </div>
           </div>
         </div>
-      </div>
+      </article>
+
+      <article class="region-card reveal" data-city="Columbus">
+        <div class="region-card__inner">
+          <div class="region-card__face region-card__face--front">
+            <div class="region-card__media">
+              <img src="https://images.pexels.com/photos/31193155/pexels-photo-31193155.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Columbus, Ohio" loading="lazy" />
+            </div>
+            <div class="region-card__body">
+              <header class="region-card__head">
+                <h3>Columbus</h3>
+                <span class="region-card__distance">54 mi · E</span>
+              </header>
+              <div class="region-card__stats">
+                <div><strong>7–10 d</strong><span>Lead time</span></div>
+                <div><strong>47</strong><span>Installs</span></div>
+                <div><strong>3</strong><span>Active jobs</span></div>
+              </div>
+              <button type="button" class="region-card__flip" aria-expanded="false">
+                <span>Local detail</span><span class="region-card__flip-icon" aria-hidden="true">+</span>
+              </button>
+            </div>
+          </div>
+          <div class="region-card__face region-card__face--back">
+            <div class="region-card__back-body">
+              <header class="region-card__head">
+                <h3>Columbus</h3>
+                <span class="region-card__distance">54 mi · E</span>
+              </header>
+              <p>Our largest metro market. COIs on file with the major Columbus-area GCs and multifamily developers.</p>
+              <ul>
+                <li><span>Services</span> Residential · Builder · Commercial</li>
+                <li><span>Trade partners</span> 14 GCs, 6 design firms</li>
+                <li><span>Recent</span> Short North townhomes, Bexley kitchen remodel</li>
+              </ul>
+              <button type="button" class="region-card__flip" aria-expanded="true">
+                <span class="region-card__flip-icon" aria-hidden="true">×</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="region-card reveal" data-city="Dayton">
+        <div class="region-card__inner">
+          <div class="region-card__face region-card__face--front">
+            <div class="region-card__media">
+              <img src="https://images.pexels.com/photos/2760979/pexels-photo-2760979.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Dayton, Ohio" loading="lazy" />
+            </div>
+            <div class="region-card__body">
+              <header class="region-card__head">
+                <h3>Dayton</h3>
+                <span class="region-card__distance">52 mi · SW</span>
+              </header>
+              <div class="region-card__stats">
+                <div><strong>7–10 d</strong><span>Lead time</span></div>
+                <div><strong>38</strong><span>Installs</span></div>
+                <div><strong>2</strong><span>Active jobs</span></div>
+              </div>
+              <button type="button" class="region-card__flip" aria-expanded="false">
+                <span>Local detail</span><span class="region-card__flip-icon" aria-hidden="true">+</span>
+              </button>
+            </div>
+          </div>
+          <div class="region-card__face region-card__face--back">
+            <div class="region-card__back-body">
+              <header class="region-card__head">
+                <h3>Dayton</h3>
+                <span class="region-card__distance">52 mi · SW</span>
+              </header>
+              <p>Steady residential and small-commercial volume. Frequent work with Oakwood and Centerville designers.</p>
+              <ul>
+                <li><span>Services</span> Residential · Builder · Commercial</li>
+                <li><span>Trade partners</span> 9 GCs, 4 design firms</li>
+                <li><span>Recent</span> Oakwood kitchen, Centerville bath suite</li>
+              </ul>
+              <button type="button" class="region-card__flip" aria-expanded="true">
+                <span class="region-card__flip-icon" aria-hidden="true">×</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="region-card reveal" data-city="Springfield">
+        <div class="region-card__inner">
+          <div class="region-card__face region-card__face--front">
+            <div class="region-card__media">
+              <img src="https://images.pexels.com/photos/20584510/pexels-photo-20584510.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Springfield, Ohio" loading="lazy" />
+              <span class="region-card__badge region-card__badge--active">Active install</span>
+            </div>
+            <div class="region-card__body">
+              <header class="region-card__head">
+                <h3>Springfield</h3>
+                <span class="region-card__distance">20 mi · S</span>
+              </header>
+              <div class="region-card__stats">
+                <div><strong>5–7 d</strong><span>Lead time</span></div>
+                <div><strong>32</strong><span>Installs</span></div>
+                <div><strong>4</strong><span>Active jobs</span></div>
+              </div>
+              <button type="button" class="region-card__flip" aria-expanded="false">
+                <span>Local detail</span><span class="region-card__flip-icon" aria-hidden="true">+</span>
+              </button>
+            </div>
+          </div>
+          <div class="region-card__face region-card__face--back">
+            <div class="region-card__back-body">
+              <header class="region-card__head">
+                <h3>Springfield</h3>
+                <span class="region-card__distance">20 mi · S</span>
+              </header>
+              <p>Closest metro to the Urbana shop — fastest turnarounds in the corridor. Strong residential remodel base.</p>
+              <ul>
+                <li><span>Services</span> Residential · Builder · Commercial</li>
+                <li><span>Trade partners</span> 7 GCs, 3 design firms</li>
+                <li><span>Recent</span> South Limestone kitchen, Ridgewood bath remodel</li>
+              </ul>
+              <button type="button" class="region-card__flip" aria-expanded="true">
+                <span class="region-card__flip-icon" aria-hidden="true">×</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="region-stats region-stats--inline reveal">
+      <div><strong>16</strong><span>cities served</span></div>
+      <div><strong>200+</strong><span>installs to date</span></div>
+      <div><strong>1–2 wk</strong><span>avg lead time</span></div>
+      <div><strong>60 mi</strong><span>service radius</span></div>
     </div>
 
     <!-- Recent installs across the corridor — strip below -->
