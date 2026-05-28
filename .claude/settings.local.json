@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.compass-stoneworks.com)",
+      "Bash(unzip -o \"C:\\\\Users\\\\belmiro gonsalves\\\\Downloads\\\\Compass_Stoneworks_Competitor_Brief.docx\" -d .brief_extract)",
+      "Bash(python -c ' *)",
+      "Bash(curl -s -o slab-01.jpg \"https://images.squarespace-cdn.com/content/v1/64d0f0363166dd789b67e64b/717afe8e-a855-4719-a6f9-843bb127d1b8/photo_2023-08-23_22-48-54.jpg\")",
+      "Bash(curl -s -o slab-02.jpg \"https://images.squarespace-cdn.com/content/v1/64d0f0363166dd789b67e64b/f3ed0c8c-5cbc-4ddb-b454-cca9cedffc2d/photo_2023-08-23_22-48-52.jpg\")",
+      "Bash(curl -s -o slab-03.jpg \"https://images.squarespace-cdn.com/content/v1/64d0f0363166dd789b67e64b/1aa0b3d4-da1d-4f83-84d2-6cdf7fcfd4fe/photo_2023-08-23_22-32-08.jpg\")",
+      "Bash(curl -s -o slab-04.jpg \"https://images.squarespace-cdn.com/content/v1/64d0f0363166dd789b67e64b/714f72e4-2603-4942-ac80-9fdcda112b1b/photo_2023-08-23_22-48-20.jpg\")",
+      "Bash(curl -s -o slab-05.jpg \"https://images.squarespace-cdn.com/content/v1/64d0f0363166dd789b67e64b/461bc0a9-3c77-44f5-a05e-8d8f7c45cc39/photo_2023-08-23_22-48-53.jpg\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(python)",
+      "Bash(ls -la \"C:\\\\Users\\\\belmiro gonsalves\\\\OneDrive\\\\Desktop\\\\compass stoneworks prototype\" 2>&1; echo \"---\"; ls -la \"C:\\\\Users\\\\belmiro gonsalves\\\\Downloads\" 2>&1 | head -30; echo \"---\"; ls -la \"C:\\\\Users\\\\belmiro gonsalves\\\\OneDrive\\\\Desktop\" 2>&1 | head -30)",
+      "Bash(npm --version)",
+      "Bash(npm root *)",
+      "Bash(python -c \"import pptx; print\\('python-pptx:', pptx.__version__\\)\")",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(node build_pptx.js)",
+      "Bash(python -m markitdown Compass_Stoneworks_Proposal.pptx)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "filesystem",
+    "thinking",
+    "21st-dev",
+    "google-stitch"
+  ]
+}
